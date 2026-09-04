@@ -17,7 +17,6 @@
       }
     },
     {
-      "comment": "Server-side code legitimately uses console.log for structured logging.",
       "files": [
         "app/api/**",
         "lib/**",

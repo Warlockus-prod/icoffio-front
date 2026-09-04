@@ -38,6 +38,11 @@ export type Post = {
   language?: SupportedLanguage;
   views?: number;
   readingTime?: number;
+  /**
+   * Overrides the default `/{locale}/article/{slug}` destination.
+   * Used by standalone pages that appear in listings alongside normal articles.
+   */
+  href?: string;
 };
 
 // Article with required content (for full article pages)
